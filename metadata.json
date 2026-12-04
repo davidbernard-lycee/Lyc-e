@@ -1,0 +1,6 @@
+{
+  "name": "Les Coulisses de la Performance — Escape Game Nutrition 4e",
+  "description": "Jeu d'évasion interactif et outil d'évaluation en nutrition sportive pour les élèves de 4e, basé sur des profils d'athlètes fictifs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
